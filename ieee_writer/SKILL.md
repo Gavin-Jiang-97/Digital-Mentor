@@ -41,16 +41,16 @@ Pause drafting or substantive rewriting that depends on unresolved ideas until t
 
 ## Knowledge Sources and Reading Rules
 
-- [学术写作规范.md](knowledge_base/学术写作规范.md): criteria for technical correspondence, evidence-bounded claims, structure, notation, derivation exposition, and simulation analysis. Retain its numbered references when reporting findings.
+- [writing_guidelines.md](knowledge_base/writing_guidelines.md): criteria for technical correspondence, evidence-bounded claims, structure, notation, derivation exposition, and simulation analysis. Retain its numbered references when reporting findings.
 - [style_profile.md](knowledge_base/style_profile.md): prose style, transitions, vocabulary, and rhetorical preferences.
 - [memory.md](knowledge_base/memory.md): terminology definitions, abbreviations, phrase examples, and manuscript conventions.
 - [error_log.md](knowledge_base/error_log.md): historical examples for human reference. During manuscript drafting, review, or revision, do not open, read, search, or load this file, including through bulk knowledge-base reads or wildcard searches. Access it only when the author explicitly asks to inspect or maintain the error log itself.
 
 | Task | Required reading |
 |---|---|
-| Draft from scratch | Read 学术写作规范.md, style_profile.md, and memory.md before drafting; select the applicable guidance for the venue and content. |
-| Local revision | Read style_profile.md and memory.md, plus the general and relevant section-specific criteria in 学术写作规范.md. |
-| Focused review and targeted revision | Read the general and relevant category of 学术写作规范.md and the surrounding manuscript context; consult style_profile.md and memory.md for style and terminology. |
+| Draft from scratch | Read writing_guidelines.md, style_profile.md, and memory.md before drafting; select the applicable guidance for the venue and content. |
+| Local revision | Read style_profile.md and memory.md, plus the general and relevant section-specific criteria in writing_guidelines.md. |
+| Focused review and targeted revision | Read the general and relevant category of writing_guidelines.md and the surrounding manuscript context; consult style_profile.md and memory.md for style and terminology. |
 
 Keep the source criteria in the knowledge base instead of copying them into this skill. Report a finding once even when several files support it. Check phrase examples for grammar and technical suitability rather than copying them verbatim.
 
@@ -89,7 +89,7 @@ Keep the response proportional to the task: issue location, criterion, reason, s
 
 ## Maintain the Knowledge Base Only When Asked
 
-For an explicit maintenance request, keep writing criteria in 学术写作规范.md, prose preferences in style_profile.md, and terminology and manuscript conventions in memory.md. Preserve error_log.md as human reference unless the author asks to change it. Propose reusable lessons when useful, but do not automatically write them back during manuscript work.
+For an explicit maintenance request, keep writing criteria in writing_guidelines.md, prose preferences in style_profile.md, and terminology and manuscript conventions in memory.md. Preserve error_log.md as human reference unless the author asks to change it. Propose reusable lessons when useful, but do not automatically write them back during manuscript work.
 
 ## Examples
 

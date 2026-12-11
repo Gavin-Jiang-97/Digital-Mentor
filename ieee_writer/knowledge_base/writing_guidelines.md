@@ -23,13 +23,23 @@
 
 ### 1.3 **让句子/段落环环相扣。**
 
-句子之间应有读者能够辨认的逻辑或语义关系，使论述从已有信息自然推进到新信息。重复前一句末尾的关键词，是明确指代的一种办法，但不是必须采用的句式；还可通过同一对象的不同条件或对立概念（如 same-scene 与 cross-scene）、问题与回应、原因与结果、概括与展开等关系衔接。后一句也可以承接更早一句提出的方向或问题，不必机械地接续紧邻句的末尾。段落之间同样应接住前文的结论、限制或待解决问题，并交代下一段为何继续讨论。以论证关系是否成立、指代是否清楚为准；不要为了制造词语上的“环环相扣”而重复用词、强加对比或写出牵强的因果关系。
+句子之间应有读者能够辨认的逻辑或语义关系，使论述遵循“旧→新（Old-to-New）”原则：句首（话题位）放置读者已知的背景或前文锚点，句尾（强调位）抛出新概念、核心痛点或关键结论。根据段落职责，可灵活选用或交叉使用以下推进模式：
+
+- **链式推进（A→B，B→C）**：上一句句尾的新信息作为下一句句首的旧信息，形成主线递进，适合引言的背景铺垫、问题聚焦与局限推导。
+- **平行推进（A→B，A→C，A→D）**：多句共享同一主位或采用并列句式，适合列举本文贡献或在同一维度下并列对比多个对象。
+- **交叉使用**：在需要同时兼顾同维对比与逻辑递进的段落（如文献综述、多模块方法介绍或仿真对比分析等）中，可将平行推进与链式推进交叉结合——同一维度下的并列对象用平行结构保持对比清晰，而在推进至“引发的局限”“下一步设计”或“研究缺口”等转向处用链式推进衔接。
+
+承接前文不必机械重复紧邻句的末尾关键词，还可通过同一对象的不同条件或对立概念（如 same-scene 与 cross-scene）、问题与回应、原因与结果、概括与展开等关系衔接，也可承接更早一句提出的方向或问题。段落之间同样应接住前文的结论、限制或待解决问题，并交代下一段为何继续讨论。整体以论证关系是否成立、指代是否清楚为准；不要为了制造词语上的“环环相扣”而机械复述、强加对比或写出牵强的因果关系。
 
 例1（关键词承接）：本文提出一种跨场景预测方法。该方法使用相对位置特征。这些特征减少了模型对绝对坐标的依赖。
 
-例2（概念对比）：若前文讨论的是同一场景内的预测，可用“Cross-scene prediction raises a different question: whether the model remains effective in an unseen scene.”转向跨场景问题。只有两种设定确有相关差异时，才应突出这一对比。
+例2（Old-to-New 链式推进）：
+- Sixth-generation (6G) wireless networks are envisioned to support ultra-high data rates by leveraging **millimeter-wave (mmWave) communications**.
+- However, **mmWave signals** suffer from severe path loss and blockage, which has motivated the emergence of **reconfigurable intelligent surfaces (RIS)**.
+- By passively reflecting incident signals, **an RIS** can smartly reconfigure the propagation environment, yet its performance gain heavily relies on **accurate channel state information (CSI)**.
+- **Acquiring such CSI** is notoriously challenging due to the lack of active radio-frequency chains, resulting in **prohibitive pilot overhead**.
 
-例3（跨句语义承接）：“Reducing the need for measurements in a new scene is a promising direction. Recollecting a full dataset after each deployment can be costly. Related studies therefore examine how a model can adapt using only a small number of measurements.”第三句承接第一句提出的方向，第二句则解释这一方向的动机；无需重复紧邻句末尾的词。
+分析：四句沿 6G → mmWave → RIS → CSI → pilot overhead 逐层推进，每句句尾抛出的新概念都在下一句句首自然承接，形成清晰的问题聚焦链条。
 
 ### 1.4 **控制单句信息量。** 
 每句话围绕一个核心意思展开，避免同时塞入技术优势、方法局限和研究动机等不同层次的内容。涉及多个对象及多个原因时，应明确各自的对应关系，必要时拆句或删减次要信息。
