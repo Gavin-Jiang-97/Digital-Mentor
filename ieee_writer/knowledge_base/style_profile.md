@@ -16,7 +16,9 @@ This file owns prose style, rhetorical choices, and user writing preferences. Se
 
 **采用的风格**
 
-- 用上一句或上一段句尾的关键词或概念承接下一句或下一段，再在句尾引出下一个对象，形成 sentence-by-sentence handoff。解释概念、方法或现象时，让下一个论述单元接着解释上一个单元留下的结果或问题。
+- 遵循 Old-to-New 原则，用上一句或上一段句尾的关键词或概念承接下一句或下一段，再在句尾引出下一个对象，形成 sentence-by-sentence handoff。解释概念、方法或现象时，让下一个论述单元接着解释上一个单元留下的结果或问题。
+- 承接前句旧信息时，可采用“指代词 + 概括名词”（如 Such CSI、This limitation、These passive elements）、“动名词/名词化”（如用 Acquiring such CSI 承接前句句尾的 accurate CSI），或直接复现核心术语；不为了避免重复而给核心技术名词换用近义词（与 1.5 术语统一原则一致）。
+- 调整语序以落实 Old-to-New 时，区分“语序前置”与“被动语态”：优先通过目的、条件或背景状语前置承接旧信息，主句仍可用主动语态（如 To mitigate this pilot overhead issue, the authors in [12] propose...）；仅当旧信息在语义上是动作承受者、且需要将新信息（原因、机制或方法）置于句尾强调位时，按需使用被动语态（如 This pilot overhead is primarily caused by...）。介绍本文工作与贡献时仍使用 We 作主语的主动句。
 - 用明确的语义关系衔接，例如 This mismatch motivates...、That limitation becomes critical when...、The observation also affects...。
 - 将中文材料的思想重写为自然的学术英语，把堆叠的表述改写为明确的对比、因果或推论关系，补全主语，并将抽象空泛的总结写具体。
 - 使用简洁的英语分句结构，减少修饰语堆叠；

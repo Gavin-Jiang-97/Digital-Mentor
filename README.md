@@ -28,7 +28,7 @@ Digital-Mentor/
 ├── ieee_writer/
 │   ├── SKILL.md
 │   └── knowledge_base/
-│       ├── 学术写作规范.md
+│       ├── writing_guidelines.md
 │       ├── style_profile.md
 │       ├── memory.md
 │       └── error_log.md
@@ -49,7 +49,7 @@ Digital-Mentor/
 
 | 文件 | 主要用途 |
 |---|---|
-| [学术写作规范.md](ieee_writer/knowledge_base/学术写作规范.md) | 提供写作准则，包括技术对象与机制、主张与证据、章节组织、符号和仿真分析等“八股”结构。 |
+| [writing_guidelines.md](ieee_writer/knowledge_base/writing_guidelines.md) | 提供写作准则，包括技术对象与机制、主张与证据、章节组织、符号和仿真分析等“八股”结构。 |
 | [style_profile.md](ieee_writer/knowledge_base/style_profile.md) | 保存作者偏好的语气、措辞和行文方式，避免“AI味”。 |
 | [memory.md](ieee_writer/knowledge_base/memory.md) | 保存研究方向的术语定义、缩写规则、短语参考，让措辞更加专业。 |
 | [error_log.md](ieee_writer/knowledge_base/error_log.md) | 供作者查阅的历史错误案例，提升自己的审美与判断力。 |
