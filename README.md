@@ -130,7 +130,7 @@ AI reviewer 的“大修”或“拒稿”判断不等同于真实期刊决定�
 
 ## 写在最后
 
-Karpathy 分享过一个值得我们警醒的判断：“You can outsource your thinking, but you can't outsource your understanding.” 换句话说，如果 AI 帮你改完一段话，你已经无法判断它是更合适还是不合适，这是一个危险信号，说明我们自己的审美和理解没有跟上。在 AI 时代，我们可以不再亲自做每一道繁琐工序，但仍然要做最后那个能做出判断与选择的人。
+Karpathy 分享过一个值得我们警醒的话：“You can outsource your thinking, but you can't outsource your understanding.” 换句话说，如果 AI 帮你改完一段话，你已经无法判断它是更合适还是不合适，这是一个危险信号，说明我们自己的审美和理解没有跟上。在 AI 时代，我们可以不再亲自做每一道繁琐工序，但仍然要成为那个能做出判断与选择的人。
 
 如果发现AI的修改或建议让你难以判断，静下心来，相信自己，单独拎出该点分析下；或者询问同门；或者先把它放一放，可能某个时刻灵感来临，问题已然迎刃而解。
 
