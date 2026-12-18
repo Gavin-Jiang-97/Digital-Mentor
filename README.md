@@ -1,4 +1,6 @@
-# Digital-Mentor：写作与评审双技能
+# fellow-skills：写作与评审双技能
+
+本仓库原名 `Digital-Mentor`，现更名为 **`fellow-skills`**，包含两层含义：一是希望由多团队与同行伙伴（fellows）共同协作、持续迭代维护；二是其中的核心写作与评审理念，沉淀自 **IEEE Fellow 袁晓军教授（电子科技大学）**与 **IEEE Fellow 王昕教授（复旦大学）**的长期学术指导与传授。
 
 这个仓库设计的初衷，是以前老师会把论文改得满页红笔，很多问题会被一遍遍指出。随着课题组规模的扩大，现在这类高密度、一针见血的写作反馈越来越稀缺。为了让大家在AI时代能自主检查论文，决定把可复用的部分沉淀成可以调用、维护和迭代的技能。
 
@@ -20,7 +22,7 @@
 下载整个仓库后，会得到下面的文件。若手动安装到 Codex，可将 `ieee_writer` 和 `ieee_reviewer` 两个文件夹分别放入本机的 Skills 目录；两个技能都要连同各自的知识库或参考文件一起保留。
 
 ```text
-Digital-Mentor/
+fellow-skills/
 ├── README.md
 ├── LICENSE
 ├── ieee_writer/
@@ -122,7 +124,9 @@ AI reviewer 的“大修”或“拒稿”判断不等同于真实期刊决定�
 
 ## 致谢
 
-**[@ElysionHuang](https://github.com/ElysionHuang)**：本项目的灵感来自以诺在科研群分享的“蒸馏老板和同事”的 Skill。我们希望继续维护这个仓库，逐步探索它在会议、期刊和杂志论文写作中的用法。
+**袁晓军教授团队（电子科技大学）**：本项目的灵感来自 **[@ElysionHuang](https://github.com/ElysionHuang)**（以诺）在科研群分享的“蒸馏老板和同事”的 Skill，现由电子科技大学袁晓军老师团队的 **[@ElysionHuang](https://github.com/ElysionHuang)**、**[@Gavin-Jiang-97](https://github.com/Gavin-Jiang-97)** 与 **刘晨晨** 共同维护与迭代，逐步探索它在会议、期刊和杂志论文写作中的用法。
+
+**王昕教授团队（复旦大学）**：感谢复旦大学王昕老师团队的 **[代鑫泓（@XinhongDai）](https://github.com/XinhongDai)** 分享并贡献了关于克制主张（soft claim）、坦诚交代假设边界与工作局限以及区分信息来源等高层次写作思路。
 
 [ARIS（Auto-claude-code-research-in-sleep）](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep)：它关于外部评审和避免作者、写作 AI 同时陷入既有叙述的思路，启发了本仓库的 reviewer 技能。当前 `ieee_reviewer` 以相对独立的视角审查IEEE无线通信论文中的大问题与细节问题，帮助作者发现自己在多轮修改中可能忽略的缺口。
 
@@ -134,4 +138,4 @@ Karpathy 分享过一个值得我们警醒的话：“You can outsource your thi
 
 如果发现AI的修改或建议让你难以判断，静下心来，相信自己，单独拎出该点分析下；或者询问同门；或者先把它放一放，可能某个时刻灵感来临，问题已然迎刃而解。
 
-欢迎在 [GitHub Issues](https://github.com/Gavin-Jiang-97/Digital-Mentor/issues) 分享使用中发现的问题或改进建议。
+欢迎在 [GitHub Issues](https://github.com/Gavin-Jiang-97/fellow-skills/issues) 分享使用中发现的问题或改进建议。
